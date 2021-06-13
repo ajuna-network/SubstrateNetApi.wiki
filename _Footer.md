@@ -1,0 +1,1 @@
+This API is being developed and maintained by the BloGa Tech AG (Switzerland) and is part of [Open Grants Program](https://github.com/w3f/Open-Grants-Program) of the Web3 Foundation.
