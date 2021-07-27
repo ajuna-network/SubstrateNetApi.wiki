@@ -12,3 +12,5 @@ To execute the unitests please follow the three steps:
 
 ## Testing Node-Template
 
+To test against the node-template you first need to set it up, please follow the [setup](https://substrate.dev/docs/en/tutorials/create-your-first-substrate-chain/setup) described in Substrate Developer Hub. Once it is up and running you can run the [IntegrationTest](https://github.com/JetonNetwork/SubstrateNetApi/tree/origin/IntegrationTest).
+
