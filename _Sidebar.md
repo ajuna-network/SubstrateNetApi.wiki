@@ -4,4 +4,4 @@
 [3. Usage](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Usage)  
 [4. Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet)  
 [5. Testing](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing)  
-[ - Node-Template](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing#testing-node-template)
+[5. a) Node-Template](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing#testing-node-template)
