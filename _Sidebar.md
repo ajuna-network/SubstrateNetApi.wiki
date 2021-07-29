@@ -9,5 +9,7 @@
 - [Guide](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing#guide)    
 - [Node-Template](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing#node-template)
 
-[6. Project]()  
-- [Update]()
+[6. Project](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Project#project)  
+- [General information](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Project#general-information)
+- [Substrate Version](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Project#substrate-version)
+- [Upgrading Substrate Version](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Project#upgrading-substrate-version)
