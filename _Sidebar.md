@@ -3,7 +3,7 @@
 1. [Installation](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Installation)
    - Unity3D  
 1. [Usage](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Usage)  
-1. [Types]()
+1. [Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#types)
    - Adding
    - Using 
 1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet)  
