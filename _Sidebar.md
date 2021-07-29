@@ -8,7 +8,7 @@
    - Using 
 1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet)  
    - [Mnemonic / Restore]()
-1. [Extension]()
+1. [Extension](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Extension#extension)
    - Creating
    - Using  
 1. [Testing](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing)  
