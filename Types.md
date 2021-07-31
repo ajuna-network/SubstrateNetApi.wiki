@@ -30,3 +30,8 @@ In the tests there is an application for both, check [here](https://github.com/J
 
 ## Struct Types
 
+Struct types inherit the StructType class and are considered as a full implementation of each field.
+
+```csharp
+    public class DispatchInfo : StructType
+```
