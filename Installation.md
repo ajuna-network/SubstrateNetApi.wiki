@@ -1,11 +1,13 @@
 ## Installation
 
-### Substrate in .NET
+### NuGet
 
-For the most actual release of the SubstratenetApi refer to the NuGet page of [SubstrateNetApi](https://www.nuget.org/packages/SubstrateNetApi/)
-For the most actual release of the SubstratenetWallet refer to the NuGet page of [SubstrateNetApi](https://www.nuget.org/packages/SubstrateNetWallet/)
+NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers. SubstrateNetApi & SubstrateNetWallet are released on NuGet.
 
-### Substrate in Unity3D
+- [SubstrateNetApi](https://www.nuget.org/packages/SubstrateNetApi/), please check for most actual release. 
+- [SubstrateNetWalletApi](https://www.nuget.org/packages/SubstrateNetWallet/), please check for most actual release. 
+
+### Unity3D
 
 #### Method A:
 Added the dependency needed, there is an example project (https://github.com/darkfriend77/Unity3DExample), which already imported the necessary dependencies. 
