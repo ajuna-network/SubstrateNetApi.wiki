@@ -1,7 +1,9 @@
 ## Installation
 
 ### Substrate in .NET
-Add NuGet package https://www.nuget.org/packages/SubstrateNetApi/
+
+For the most actual release of the SubstratenetApi refer to the NuGet page of [SubstrateNetApi](https://www.nuget.org/packages/SubstrateNetApi/)
+For the most actual release of the SubstratenetWallet refer to the NuGet page of [SubstrateNetApi](https://www.nuget.org/packages/SubstrateNetWallet/)
 
 ### Substrate in Unity3D
 
