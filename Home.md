@@ -8,7 +8,9 @@ This project has been started by darkfriend77 as a proove of concept in october'
 
 The project behind the SubstrateNetApi, is [Polkadot Play](https://polkadotplay.com/) and the flagship game [DOTMog](dotmog.com), backed by the swiss company BloGa Tech AG.
 
-## Projects
+## Other Projects
+
+Those projects are related to the SubstrateNetApi, by either implementing the API or being supported in the API.
 
 - [SubstrateNetApiExt](https://github.com/JetonNetwork/SubstrateNetApiExt), SubstrateNetApi Extension Template a simple template for custom extension that integrate a pallet or set of pallets functionality for SubstrateNetApi.
 - [Unity3DExample](https://github.com/dotmog/Unity3DExample), basic example of two test scenes implementing the substrate net api.
