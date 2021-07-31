@@ -25,16 +25,6 @@ With the mnemonic seed the basic wallet will use the Sr25519 key type.
         public async Task<bool> CreateAsync(string password, string mnemonic, string walletName = DefaultWalletName)
 ```
 
-The wallet file is held in the format of JSON, and has the following structure. PublicKey
-
-```json
-{
- "PublicKey": "n54B....Wk4=",
- "EncryptedSeed": "F+Oa....dRPqKQ=",
- "Salt": "NPBi....ulQ=="
-}
-```
-
 ### Mnemonic / Restore
 
 The current implementation of Mnemonic allows to add a mnemonic, from the application side, to be sure to be in line with what is allowed and whatnot, please refer to the implementation and the tests in the SubstrateNetApi under [Mnemonic](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetApi/Mnemonic.cs) and [MnemonicTest](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetApiTest/MemonicTest.cs).
@@ -51,3 +41,17 @@ The creation from mnemonic is deterministic and is reproducable, so a restore of
 ### Recover a wallet
 
 ### Add subscriptions
+
+### Wallet File
+
+The [WalletFile](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetWallet/WalletFile.cs) is held in the format of JSON, and has the following structure.
+
+```json
+{
+ "KeyType":0,
+ "PublicKey": "n54B....Wk4=",
+ "EncryptedSeed": "F+Oa....dRPqKQ=",
+ "Salt": "NPBi....ulQ=="
+}
+```
+
