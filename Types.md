@@ -11,3 +11,22 @@ Base types inherit [BaseType](https://github.com/JetonNetwork/SubstrateNetApi/bl
 ```csharp
     public class U32 : BaseType<uint>
 ```
+
+## Enum Types
+
+Adding simple enum types is simply done by inheriting from EnumType<T>, and is handled by adding the specific enum type.
+
+```csharp
+    public enum GameEventType
+    {
+        Default,
+        Hatch
+    }
+```
+
+If the enum has variants that involve parameters, you can choose to implement it as a structure or inheriting the ExtEnumType.
+
+In the tests there is an application for both, check [here](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetApiTest/TypeConverters/TypeEncodingTest.cs).
+
+## Struct Types
+
