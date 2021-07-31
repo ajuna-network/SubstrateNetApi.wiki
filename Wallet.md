@@ -11,6 +11,8 @@ SubstrateNetWallet is a Wallet built on top of the SubstrateNetApi, it offers co
 - realtime (subscription) updated newHeads and finalizedHeads
 - realtime (subscription) updated extrinsicUpdate
 
+For Password and Wallet validation, please look at the inline code description in the [Wallet.cs](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetWallet/Wallet.cs).
+
 ### Create
 
 To create the wallet the SubstrateNetWallet offers two kinds of creations, one is with Mnemonic and one is without. Both creation methods will encrypt their private key with a random salted AES encryption into a wallet file, the creation method without the mnemonic seed is depending on the wallet file and if that is lost the wallet isn't accessible anymore. creating with the mnemonic seed will allow recreating a lost wallet file.
@@ -37,10 +39,9 @@ The creation from mnemonic is deterministic and is reproducable, so a restore of
 
 ### Unlock
 
+The process of unlocking a wallet file changes the state of the wallet to IsUnlocked = true.
 
-### Recover a wallet
-
-### Add subscriptions
+### Subscription
 
 ### Wallet File
 
