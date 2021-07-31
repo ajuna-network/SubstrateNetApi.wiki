@@ -5,8 +5,8 @@
 1. [Usage](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Usage)  
 1. [Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#types)
    - [Base Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#base-types)
-   - Adding
-   - Using 
+   - [Enum Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#enum-types)
+   - [Struct Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#struct-types)
 1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet) 
    - [Create](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet#create-a-new-wallet) 
    - [Mnemonic / Restore](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet#mnemonic--restore)
