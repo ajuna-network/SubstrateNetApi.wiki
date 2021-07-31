@@ -6,7 +6,8 @@
 1. [Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#types)
    - Adding
    - Using 
-1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet)  
+1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet) 
+   - [Create](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet#create-a-new-wallet) 
    - [Mnemonic / Restore]()
 1. [Extension](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Extension#extension)
 1. [Testing](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing)  
