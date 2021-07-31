@@ -6,4 +6,4 @@ Substrate .NET API is an API for handling access Substrate-Nodes with C#, the AP
 
 This project has been started by darkfriend77 as a proove of concept in october'20, the goal was to proove Unity3D compatibility towards substrate. [Substrate](https://substrate.dev/) is a modular framework that enables you to create purpose-built blockchains by composing custom or pre-built components. After succeding every aspect crucial for developing mobile games on unity against substrate, the project decided to work further with the API and apply for a first [open-grant](https://github.com/w3f/Grants-Program/blob/master/applications/dotmog.md) from the Web3 Foundation.
 
-The project behind the SubstrateNetApi, is Polkadot Play and the flagship game [DOTMog](dotmog.com), backed by the swiss company BloGa Tech AG.
+The project behind the SubstrateNetApi, is [Polkadot Play](https://polkadotplay.com/) and the flagship game [DOTMog](dotmog.com), backed by the swiss company BloGa Tech AG.
