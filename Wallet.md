@@ -33,7 +33,19 @@ The wallet file is held in the format of JSON, and has the following structure. 
  "Salt": "NPBi....ulQ=="
 }
 ```
-### Unlock a wallet
+
+### Mnemonic / Restore
+
+The current implementation of Mnemonic allows to add a mnemonic, from the application side, to be sure to be in line with what is allowed and whatnot, please refer to the implementation and the tests in the SubstrateNetApi under [Mnemonic](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetApi/Mnemonic.cs) and [MnemonicTest](https://github.com/JetonNetwork/SubstrateNetApi/blob/origin/SubstrateNetApiTest/MemonicTest.cs).
+
+The creation from mnemonic is deterministic and is reproducible, so a restore of a lost wallet, of which the owner still has the mnemonic can be just recreated by using the create function.
+
+```csharp
+        public async Task<bool> CreateAsync(string password, string mnemonic, string walletName = DefaultWalletName)
+```
+
+### Unlock
+
 
 ### Recover a wallet
 
