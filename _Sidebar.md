@@ -5,6 +5,7 @@
    - [Unity3D](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Installation#substrate-in-unity3d)  
 1. [Usage](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Usage)  
 1. [Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#types)
+   - [Custom Type](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#custom-type)
    - [Base Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#base-types)
    - [Enum Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#enum-types)
    - [Struct Types](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Types#struct-types)
