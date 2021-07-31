@@ -9,6 +9,7 @@
 1. [Wallet](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet) 
    - [Create](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet#create-a-new-wallet) 
    - [Mnemonic / Restore]()
+   - [Wallet File](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Wallet#wallet-file)
 1. [Extension](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Extension#extension)
 1. [Testing](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing)  
    - [Guide](https://github.com/JetonNetwork/SubstrateNetApi/wiki/Testing#guide)    
