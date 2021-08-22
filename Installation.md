@@ -1,5 +1,7 @@
 ## Installation
 
+Important: If you add dependencies manual, make sure to use corresponding versions.
+
 ### NuGet
 
 NuGet is the package manager for .NET. The NuGet client tools provide the ability to produce and consume packages. The NuGet Gallery is the central package repository used by all package authors and consumers. SubstrateNetApi & SubstrateNetWallet are released on NuGet.
