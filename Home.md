@@ -8,7 +8,7 @@ This project has been started by darkfriend77 as a proove of concept in october'
 
 ![ajuna-Header-1080p_with_logo](https://user-images.githubusercontent.com/17710198/136851142-2e4158ff-a6a7-4d26-9ea5-9833d62da3fa.png)
 
-The project behind the SubstrateNetApi, is [Polkadot Play](https://polkadotplay.com/) and the flagship game [DOTMog](dotmog.com), backed by the swiss company BloGa Tech AG.
+The project behind the SubstrateNetApi, is [Ajuna Network](https://ajuna.io/) and the flagship game [DOTMog](dotmog.com), backed by the swiss company BloGa Tech AG.
 
 ## Other Projects
 
